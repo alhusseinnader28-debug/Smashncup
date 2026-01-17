@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smash N' Cup Menu</title>
+    <style>
+        :root {
+            --primary-orange: #ff5722;
+            --dark-bg: #121212;
+            --card-bg: rgba(20, 20, 20, 0.9);
+            --text-white: #ffffff;
+            --text-gray: #b0b0b0;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-white);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            border: 2px solid var(--primary-orange);
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            color: var(--primary-orange);
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+
+        .section-title {
+            background-color: var(--primary-orange);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin: 20px 0;
+            font-weight: bold;
+            clip-path: polygon(5% 0%, 95% 0%, 100% 50%, 95% 100%, 5% 100%, 0% 50%);
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .menu-item {
+            border-bottom: 1px solid #333;
+            padding: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--text-white);
+        }
+
+        .item-desc {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            margin-top: 5px;
+        }
+
+        .item-price {
+            color: var(--primary-orange);
+            font-weight: bold;
+            margin-left: 15px;
+            white-space: nowrap;
+        }
+
+        .arabic-text {
+            display: block;
+            color: var(--primary-orange);
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+            margin-top: 2px;
+        }
+
+        .footer-info {
+            text-align: center;
+            margin-top: 40px;
+            border-top: 2px solid var(--primary-orange);
+            padding-top: 20px;
+        }
+
+        .delivery {
+            background: var(--primary-orange);
+            color: black;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>SMASH N' CUP</h1>
+        <p>OPEN DAILY 12PM - 12AM</p>
+    </div>
+
+    <div class="section-title">BURGER MENU</div>
+    <div class="grid-container">
+        <div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <span class="item-name">Original Smashed Burger</span>
+                    <span class="arabic-text">برغر الاوريجينال</span>
+                    <p class="item-desc">Smashed Beef, Cheddar, Pickles, Caramelized Onions, Smashed Sauce</p>
+                </div>
+                <div class="item-price">S: 400,000 L.L<br>D: 550,000 L.L</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <span class="item-name">Mushroom Smashed</span>
+                    <span class="arabic-text">برغر صوص فطر</span>
+                </div>
+                <div class="item-price">500,000 L.L</div>
+            </div>
+        </div>
+        <div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <span class="item-name">Lebanese Burger</span>
+                    <span class="arabic-text">برغر لبنانية</span>
+                </div>
+                <div class="item-price">400,000 L.L</div>
+            </div>
+            <div class="menu-item">
+                <div class="item-info">
+                    <span class="item-name">American Burger</span>
+                    <span class="arabic-text">برغر أميركية</span>
+                </div>
+                <div class="item-price">500,000 L.L</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-title">PASTA</div>
+    <div class="grid-container">
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">Chicken Alfredo</span>
+                <span class="arabic-text">تشيكن ألفريدو</span>
+            </div>
+            <div class="item-price">650,000 L.L</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">Mac And Cheese</span>
+                <span class="arabic-text">ماك أند تشيز</span>
+            </div>
+            <div class="item-price">650,000 L.L</div>
+        </div>
+    </div>
+
+    <div class="section-title">BOXES</div>
+    <div class="grid-container">
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">Smash N' Cup Box</span>
+                <span class="arabic-text">سماش بوكس</span>
+            </div>
+            <div class="item-price">1,000,000 L.L</div>
+        </div>
+        <div class="menu-item">
+            <div class="item-info">
+                <span class="item-name">Crispy Box</span>
+                <span class="arabic-text">كريسبي بوكس</span>
+            </div>
+            <div class="item-price">650,000 L.L</div>
+        </div>
+    </div>
+
+    <div class="footer-info">
+        <div class="delivery">DELIVERY ORDER: 78954828</div>
+        <p>LOCATION: MAZBOUD / MAIN ROAD</p>
+    </div>
+</div>
+
+</body>
+</html>
